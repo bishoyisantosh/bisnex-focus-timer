@@ -1,0 +1,1 @@
+const assert=require('node:assert/strict');function format(s){s=Math.max(0,Math.ceil(s));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}assert.equal(format(1500),'25:00');assert.equal(format(61),'01:01');assert.equal(format(-3),'00:00');console.log('Tests passed');
